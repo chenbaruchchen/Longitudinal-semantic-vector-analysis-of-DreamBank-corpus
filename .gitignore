@@ -1,0 +1,13 @@
+# תיקיות מערכת, סביבות וירטואליות ובנייה
+.dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+
+# דאטה גולמי ומעובד כבד (שמור ב-Git רק את טבלאות הסיכום הקטנות)
+data/raw/
+data/processed/*.csv
+!data/processed/*_summary.csv
